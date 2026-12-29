@@ -7,6 +7,9 @@
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-Interactions_API-4285F4?logo=google&logoColor=white)
 ![Static URL Safety](https://img.shields.io/badge/URL_Engine-Zero--Network-0E7490)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cybershield-ai-a8hgpaoqjgvzpixezw6mam.streamlit.app/)
+
+
 > **Privacy & Heuristic Notice:** Risk scores are heuristic severity indicators, not calibrated probabilities. Static checks cannot conclusively guarantee whether a link or sender is safe or malicious. **Do not upload real passwords, OTPs, banking records, or sensitive personal data.**
 
 ---
