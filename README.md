@@ -316,6 +316,16 @@ To host CyberShield AI on **Streamlit Community Cloud**:
 
 ---
 
+## SDG Alignment & Local Impact
+
+CyberShield AI supports three UN Sustainable Development Goals, particularly for communities where cybersecurity awareness is still growing:
+
+- **SDG 9 (Industry, Innovation & Infrastructure):** Builds resilient, zero-network-first digital safety tooling using modern AI with built-in prompt-injection defenses.
+- **SDG 16 (Peace, Justice & Strong Institutions):** Helps reduce online fraud, phishing, and digital impersonation through transparent, explainable risk analysis.
+- **SDG 8 (Decent Work & Economic Growth):** Protects everyday families, students, and small businesses from financial scams targeting local banking and payment services.
+
+---
+
 ## Author & Disclaimer
 
 **Author:** Abdul Ahad
