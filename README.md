@@ -28,7 +28,9 @@
 - [Getting Started](#getting-started)
 - [Deployment](#deployment)
 - [Limitations & Roadmap](#limitations--roadmap)
+- [SDG Alignment & Local Impact](#sdg-alignment--local-impact)
 - [Author & Disclaimer](#author--disclaimer)
+
 
 ---
 
